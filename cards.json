@@ -1941,7 +1941,8 @@
       "description": "Euclid of Alexandria (fl. c. 300 BCE) — Alexandrian Geometer; Author of the Elements",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/divine/_static/medallion.svg",
-      "image_alt": "Euclid",
+      "image": "https://geometor.github.io/euclid/_static/medallion.svg",
+      "image_alt": "Euclid of Alexandria Medallion",
       "facets": {
         "death_year": "-300",
         "death_year_sort": -300,
