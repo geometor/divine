@@ -1,6 +1,9 @@
 :navigation: footer
 :order: 10
 :nav_title: Usage
+:kicker: Symbolic Analysis Engine · Python API & Synthesis Guides
+:description: Build any geometric model with geometor.model and scan every collinear point sequence for extreme.
+:card_image: constructions/02-equilateral-hexagon/01-odom-equilateral/01-odom-equilateral.svg
 
 ==================
 Using This Edition
