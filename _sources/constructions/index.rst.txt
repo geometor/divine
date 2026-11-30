@@ -59,6 +59,5 @@ Scholarly Apparatus
    :hidden:
 
    comparative_table
-   bibliography
    people/index
    glossary

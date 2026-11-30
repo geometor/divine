@@ -58,7 +58,7 @@ Reference & Project
       .. rubric:: Scholarly Apparatus
 
       * :doc:`People <constructions/people/index>` — Profiles of Euclid, Ptolemy, Kepler, George Odom, Kurt Hofstetter, Alexander Bogomolny, and contemporary contributors
-      * :doc:`Bibliography <constructions/bibliography>` — Classical treatises, journal papers, and *Cut-the-Knot* archival citations
+      * :doc:`Bibliography </bibliography/index>` — Classical treatises, journal papers, and *Cut-the-Knot* archival citations
       * :doc:`Glossary <constructions/glossary>` — Definitions of extreme and mean ratio, golden chains, quadrance, and Lemoine simplicity
 
    .. container:: home-col
@@ -76,3 +76,4 @@ Reference & Project
    about/index
    constructions/index
    usage/index
+   bibliography/index

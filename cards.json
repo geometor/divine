@@ -28,6 +28,1411 @@
         "about-divine"
       ]
     },
+    "bibliography/bataille-2011": {
+      "id": "bibliography/bataille-2011",
+      "docname": "bibliography/bataille-2011",
+      "type": "reference",
+      "title": "Another Simple Construction of the Golden Section",
+      "url": "https://geometor.github.io/divine/bibliography/bataille-2011.html",
+      "kicker": "GEOMETOR • divine",
+      "description": "Another Simple Construction of the Golden Section (2011) Michel Bataille — Forum Geometricorum 11, pp. 55–56. Constructs φ from an equilateral triangle and square erected on the same segment.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/divine/_static/medallion.svg",
+      "image_alt": "Another Simple Construction of the Golden Section",
+      "facets": {
+        "year": "2011",
+        "year_sort": 2011,
+        "year_display": "2011"
+      },
+      "bib": {
+        "citation_key": "bataille_2011"
+      },
+      "labels": [
+        "cite-bataille-2011"
+      ]
+    },
+    "bibliography/bogomolny-2x2": {
+      "id": "bibliography/bogomolny-2x2",
+      "docname": "bibliography/bogomolny-2x2",
+      "type": "reference",
+      "title": "Cut-the-Knot: Golden Ratio in 2×2 Square",
+      "url": "https://geometor.github.io/divine/bibliography/bogomolny-2x2.html",
+      "kicker": "GEOMETOR • divine",
+      "description": "Cut-the-Knot: Golden Ratio in 2×2 Square (1996–2018) Alexander Bogomolny — © 1996–2018. Interactive Mathematics Miscellany and Puzzles (cut-the-knot.org), © 1996–2018 Alexander Bogomolny. URL…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/divine/_static/medallion.svg",
+      "image_alt": "Cut-the-Knot: Golden Ratio in 2×2 Square",
+      "facets": {
+        "year": "1996",
+        "year_sort": 1996,
+        "year_display": "1996",
+        "edition_year": "2018"
+      },
+      "bib": {
+        "citation_key": "bogomolny_2x2"
+      },
+      "labels": [
+        "cite-bogomolny-2x2"
+      ]
+    },
+    "bibliography/bogomolny-3-tangent": {
+      "id": "bibliography/bogomolny-3-tangent",
+      "docname": "bibliography/bogomolny-3-tangent",
+      "type": "reference",
+      "title": "Cut-the-Knot: Golden Ratio in Three Tangent Circles",
+      "url": "https://geometor.github.io/divine/bibliography/bogomolny-3-tangent.html",
+      "kicker": "GEOMETOR • divine",
+      "description": "Cut-the-Knot: Golden Ratio in Three Tangent Circles (1996–2018) Alexander Bogomolny — © 1996–2018. Interactive Mathematics Miscellany and Puzzles (cut-the-knot.org), © 1996–2018 Alexander Bogomolny. URL…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/divine/_static/medallion.svg",
+      "image_alt": "Cut-the-Knot: Golden Ratio in Three Tangent Circles",
+      "facets": {
+        "year": "1996",
+        "year_sort": 1996,
+        "year_display": "1996",
+        "edition_year": "2018"
+      },
+      "bib": {
+        "citation_key": "bogomolny_3_tangent"
+      },
+      "labels": [
+        "cite-bogomolny-3-tangent"
+      ]
+    },
+    "bibliography/bogomolny-345": {
+      "id": "bibliography/bogomolny-345",
+      "docname": "bibliography/bogomolny-345",
+      "type": "reference",
+      "title": "Cut-the-Knot: Golden Ratio and the Egyptian 3-4-5 Triangle",
+      "url": "https://geometor.github.io/divine/bibliography/bogomolny-345.html",
+      "kicker": "GEOMETOR • divine",
+      "description": "Cut-the-Knot: Golden Ratio and the Egyptian 3-4-5 Triangle (1996–2018) Alexander Bogomolny — © 1996–2018. Interactive Mathematics Miscellany and Puzzles (cut-the-knot.org), © 1996–2018 Alexander Bogomolny. URL…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/divine/_static/medallion.svg",
+      "image_alt": "Cut-the-Knot: Golden Ratio and the Egyptian 3-4-5 Triangle",
+      "facets": {
+        "year": "1996",
+        "year_sort": 1996,
+        "year_display": "1996",
+        "edition_year": "2018"
+      },
+      "bib": {
+        "citation_key": "bogomolny_345"
+      },
+      "labels": [
+        "cite-bogomolny-345"
+      ]
+    },
+    "bibliography/bogomolny-345-tqh": {
+      "id": "bibliography/bogomolny-345-tqh",
+      "docname": "bibliography/bogomolny-345-tqh",
+      "type": "reference",
+      "title": "Cut-the-Knot: Another Golden Ratio in the 3-4-5 Triangle",
+      "url": "https://geometor.github.io/divine/bibliography/bogomolny-345-tqh.html",
+      "kicker": "GEOMETOR • divine",
+      "description": "Cut-the-Knot: Another Golden Ratio in the 3-4-5 Triangle (1996–2018) Alexander Bogomolny — © 1996–2018. Interactive Mathematics Miscellany and Puzzles (cut-the-knot.org), © 1996–2018 Alexander Bogomolny. URL…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/divine/_static/medallion.svg",
+      "image_alt": "Cut-the-Knot: Another Golden Ratio in the 3-4-5 Triangle",
+      "facets": {
+        "year": "1996",
+        "year_sort": 1996,
+        "year_display": "1996",
+        "edition_year": "2018"
+      },
+      "bib": {
+        "citation_key": "bogomolny_345_tqh"
+      },
+      "labels": [
+        "cite-bogomolny-345-tqh"
+      ]
+    },
+    "bibliography/bogomolny-3x3-1": {
+      "id": "bibliography/bogomolny-3x3-1",
+      "docname": "bibliography/bogomolny-3x3-1",
+      "type": "reference",
+      "title": "Cut-the-Knot: Golden Ratio in 3×3 Square",
+      "url": "https://geometor.github.io/divine/bibliography/bogomolny-3x3-1.html",
+      "kicker": "GEOMETOR • divine",
+      "description": "Cut-the-Knot: Golden Ratio in 3×3 Square (1996–2018) Alexander Bogomolny — © 1996–2018. Interactive Mathematics Miscellany and Puzzles (cut-the-knot.org), © 1996–2018 Alexander Bogomolny. URL…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/divine/_static/medallion.svg",
+      "image_alt": "Cut-the-Knot: Golden Ratio in 3×3 Square",
+      "facets": {
+        "year": "1996",
+        "year_sort": 1996,
+        "year_display": "1996",
+        "edition_year": "2018"
+      },
+      "bib": {
+        "citation_key": "bogomolny_3x3_1"
+      },
+      "labels": [
+        "cite-bogomolny-3x3-1"
+      ]
+    },
+    "bibliography/bogomolny-3x3-2": {
+      "id": "bibliography/bogomolny-3x3-2",
+      "docname": "bibliography/bogomolny-3x3-2",
+      "type": "reference",
+      "title": "Cut-the-Knot: Another Golden Ratio in 3×3 Square",
+      "url": "https://geometor.github.io/divine/bibliography/bogomolny-3x3-2.html",
+      "kicker": "GEOMETOR • divine",
+      "description": "Cut-the-Knot: Another Golden Ratio in 3×3 Square (1996–2018) Alexander Bogomolny — © 1996–2018. Interactive Mathematics Miscellany and Puzzles (cut-the-knot.org), © 1996–2018 Alexander Bogomolny. URL…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/divine/_static/medallion.svg",
+      "image_alt": "Cut-the-Knot: Another Golden Ratio in 3×3 Square",
+      "facets": {
+        "year": "1996",
+        "year_sort": 1996,
+        "year_display": "1996",
+        "edition_year": "2018"
+      },
+      "bib": {
+        "citation_key": "bogomolny_3x3_2"
+      },
+      "labels": [
+        "cite-bogomolny-3x3-2"
+      ]
+    },
+    "bibliography/bogomolny-5-6": {
+      "id": "bibliography/bogomolny-5-6",
+      "docname": "bibliography/bogomolny-5-6",
+      "type": "reference",
+      "title": "Cut-the-Knot: Golden Ratio in Pentagon and Hexagon",
+      "url": "https://geometor.github.io/divine/bibliography/bogomolny-5-6.html",
+      "kicker": "GEOMETOR • divine",
+      "description": "Cut-the-Knot: Golden Ratio in Pentagon and Hexagon (1996–2018) Alexander Bogomolny — © 1996–2018. Interactive Mathematics Miscellany and Puzzles (cut-the-knot.org), © 1996–2018 Alexander Bogomolny. URL…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/divine/_static/medallion.svg",
+      "image_alt": "Cut-the-Knot: Golden Ratio in Pentagon and Hexagon",
+      "facets": {
+        "year": "1996",
+        "year_sort": 1996,
+        "year_display": "1996",
+        "edition_year": "2018"
+      },
+      "bib": {
+        "citation_key": "bogomolny_5_6"
+      },
+      "labels": [
+        "cite-bogomolny-5-6"
+      ]
+    },
+    "bibliography/bogomolny-arioni-square": {
+      "id": "bibliography/bogomolny-arioni-square",
+      "docname": "bibliography/bogomolny-arioni-square",
+      "type": "reference",
+      "title": "Cut-the-Knot: Golden Ratio by Rotating a Square",
+      "url": "https://geometor.github.io/divine/bibliography/bogomolny-arioni-square.html",
+      "kicker": "GEOMETOR • divine",
+      "description": "Cut-the-Knot: Golden Ratio by Rotating a Square (1996–2018) Alexander Bogomolny — © 1996–2018. Interactive Mathematics Miscellany and Puzzles (cut-the-knot.org), © 1996–2018 Alexander Bogomolny. URL…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/divine/_static/medallion.svg",
+      "image_alt": "Cut-the-Knot: Golden Ratio by Rotating a Square",
+      "facets": {
+        "year": "1996",
+        "year_sort": 1996,
+        "year_display": "1996",
+        "edition_year": "2018"
+      },
+      "bib": {
+        "citation_key": "bogomolny_arioni_square"
+      },
+      "labels": [
+        "cite-bogomolny-arioni-square"
+      ]
+    },
+    "bibliography/bogomolny-bui-1": {
+      "id": "bibliography/bogomolny-bui-1",
+      "docname": "bibliography/bogomolny-bui-1",
+      "type": "reference",
+      "title": "Cut-the-Knot: Golden Ratio in Circle",
+      "url": "https://geometor.github.io/divine/bibliography/bogomolny-bui-1.html",
+      "kicker": "GEOMETOR • divine",
+      "description": "Cut-the-Knot: Golden Ratio in Circle (1996–2018) Alexander Bogomolny — © 1996–2018. Interactive Mathematics Miscellany and Puzzles (cut-the-knot.org), © 1996–2018 Alexander Bogomolny. URL…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/divine/_static/medallion.svg",
+      "image_alt": "Cut-the-Knot: Golden Ratio in Circle",
+      "facets": {
+        "year": "1996",
+        "year_sort": 1996,
+        "year_display": "1996",
+        "edition_year": "2018"
+      },
+      "bib": {
+        "citation_key": "bogomolny_bui_1"
+      },
+      "labels": [
+        "cite-bogomolny-bui-1"
+      ]
+    },
+    "bibliography/bogomolny-bui-3": {
+      "id": "bibliography/bogomolny-bui-3",
+      "docname": "bibliography/bogomolny-bui-3",
+      "type": "reference",
+      "title": "Cut-the-Knot: Golden Ratio in Right Isosceles Triangle",
+      "url": "https://geometor.github.io/divine/bibliography/bogomolny-bui-3.html",
+      "kicker": "GEOMETOR • divine",
+      "description": "Cut-the-Knot: Golden Ratio in Right Isosceles Triangle (1996–2018) Alexander Bogomolny — © 1996–2018. Interactive Mathematics Miscellany and Puzzles (cut-the-knot.org), © 1996–2018 Alexander Bogomolny. URL…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/divine/_static/medallion.svg",
+      "image_alt": "Cut-the-Knot: Golden Ratio in Right Isosceles Triangle",
+      "facets": {
+        "year": "1996",
+        "year_sort": 1996,
+        "year_display": "1996",
+        "edition_year": "2018"
+      },
+      "bib": {
+        "citation_key": "bogomolny_bui_3"
+      },
+      "labels": [
+        "cite-bogomolny-bui-3"
+      ]
+    },
+    "bibliography/bogomolny-bui-general": {
+      "id": "bibliography/bogomolny-bui-general",
+      "docname": "bibliography/bogomolny-bui-general",
+      "type": "reference",
+      "title": "Cut-the-Knot: Golden Ratio in Circle — in Droves",
+      "url": "https://geometor.github.io/divine/bibliography/bogomolny-bui-general.html",
+      "kicker": "GEOMETOR • divine",
+      "description": "Cut-the-Knot: Golden Ratio in Circle — in Droves (1996–2018) Alexander Bogomolny — © 1996–2018. Interactive Mathematics Miscellany and Puzzles (cut-the-knot.org), © 1996–2018 Alexander Bogomolny. URL…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/divine/_static/medallion.svg",
+      "image_alt": "Cut-the-Knot: Golden Ratio in Circle — in Droves",
+      "facets": {
+        "year": "1996",
+        "year_sort": 1996,
+        "year_display": "1996",
+        "edition_year": "2018"
+      },
+      "bib": {
+        "citation_key": "bogomolny_bui_general"
+      },
+      "labels": [
+        "cite-bogomolny-bui-general"
+      ]
+    },
+    "bibliography/bogomolny-buratino1": {
+      "id": "bibliography/bogomolny-buratino1",
+      "docname": "bibliography/bogomolny-buratino1",
+      "type": "reference",
+      "title": "Cut-the-Knot: Golden Ratio in Square",
+      "url": "https://geometor.github.io/divine/bibliography/bogomolny-buratino1.html",
+      "kicker": "GEOMETOR • divine",
+      "description": "Cut-the-Knot: Golden Ratio in Square (1996–2018) Alexander Bogomolny — © 1996–2018. Interactive Mathematics Miscellany and Puzzles (cut-the-knot.org), © 1996–2018 Alexander Bogomolny. URL…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/divine/_static/medallion.svg",
+      "image_alt": "Cut-the-Knot: Golden Ratio in Square",
+      "facets": {
+        "year": "1996",
+        "year_sort": 1996,
+        "year_display": "1996",
+        "edition_year": "2018"
+      },
+      "bib": {
+        "citation_key": "bogomolny_buratino1"
+      },
+      "labels": [
+        "cite-bogomolny-buratino1"
+      ]
+    },
+    "bibliography/bogomolny-buratino8": {
+      "id": "bibliography/bogomolny-buratino8",
+      "docname": "bibliography/bogomolny-buratino8",
+      "type": "reference",
+      "title": "Cut-the-Knot: Golden Ratio in Rhombus",
+      "url": "https://geometor.github.io/divine/bibliography/bogomolny-buratino8.html",
+      "kicker": "GEOMETOR • divine",
+      "description": "Cut-the-Knot: Golden Ratio in Rhombus (1996–2018) Alexander Bogomolny — © 1996–2018. Interactive Mathematics Miscellany and Puzzles (cut-the-knot.org), © 1996–2018 Alexander Bogomolny. URL…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/divine/_static/medallion.svg",
+      "image_alt": "Cut-the-Knot: Golden Ratio in Rhombus",
+      "facets": {
+        "year": "1996",
+        "year_sort": 1996,
+        "year_display": "1996",
+        "edition_year": "2018"
+      },
+      "bib": {
+        "citation_key": "bogomolny_buratino8"
+      },
+      "labels": [
+        "cite-bogomolny-buratino8"
+      ]
+    },
+    "bibliography/bogomolny-four-circles": {
+      "id": "bibliography/bogomolny-four-circles",
+      "docname": "bibliography/bogomolny-four-circles",
+      "type": "reference",
+      "title": "Cut-the-Knot: Four Golden Circles",
+      "url": "https://geometor.github.io/divine/bibliography/bogomolny-four-circles.html",
+      "kicker": "GEOMETOR • divine",
+      "description": "Cut-the-Knot: Four Golden Circles (1996–2018) Alexander Bogomolny — © 1996–2018. Interactive Mathematics Miscellany and Puzzles (cut-the-knot.org), © 1996–2018 Alexander Bogomolny. URL…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/divine/_static/medallion.svg",
+      "image_alt": "Cut-the-Knot: Four Golden Circles",
+      "facets": {
+        "year": "1996",
+        "year_sort": 1996,
+        "year_display": "1996",
+        "edition_year": "2018"
+      },
+      "bib": {
+        "citation_key": "bogomolny_four_circles"
+      },
+      "labels": [
+        "cite-bogomolny-four-circles"
+      ]
+    },
+    "bibliography/bogomolny-golden-cross": {
+      "id": "bibliography/bogomolny-golden-cross",
+      "docname": "bibliography/bogomolny-golden-cross",
+      "type": "reference",
+      "title": "Cut-the-Knot: Golden Cross and Golden Square",
+      "url": "https://geometor.github.io/divine/bibliography/bogomolny-golden-cross.html",
+      "kicker": "GEOMETOR • divine",
+      "description": "Cut-the-Knot: Golden Cross and Golden Square (1996–2018) Alexander Bogomolny — © 1996–2018. Interactive Mathematics Miscellany and Puzzles (cut-the-knot.org), © 1996–2018 Alexander Bogomolny. URL…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/divine/_static/medallion.svg",
+      "image_alt": "Cut-the-Knot: Golden Cross and Golden Square",
+      "facets": {
+        "year": "1996",
+        "year_sort": 1996,
+        "year_display": "1996",
+        "edition_year": "2018"
+      },
+      "bib": {
+        "citation_key": "bogomolny_golden_cross"
+      },
+      "labels": [
+        "cite-bogomolny-golden-cross"
+      ]
+    },
+    "bibliography/bogomolny-golden-ratio": {
+      "id": "bibliography/bogomolny-golden-ratio",
+      "docname": "bibliography/bogomolny-golden-ratio",
+      "type": "reference",
+      "title": "Cut-the-Knot: Golden Ratio in Geometry",
+      "url": "https://geometor.github.io/divine/bibliography/bogomolny-golden-ratio.html",
+      "kicker": "GEOMETOR • divine",
+      "description": "Cut-the-Knot: Golden Ratio in Geometry (1996–2018) Alexander Bogomolny — © 1996–2018. Interactive Mathematics Miscellany and Puzzles (cut-the-knot.org), © 1996–2018 Alexander Bogomolny. URL…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/divine/_static/medallion.svg",
+      "image_alt": "Cut-the-Knot: Golden Ratio in Geometry",
+      "facets": {
+        "year": "1996",
+        "year_sort": 1996,
+        "year_display": "1996",
+        "edition_year": "2018"
+      },
+      "bib": {
+        "citation_key": "bogomolny_golden_ratio"
+      },
+      "labels": [
+        "cite-bogomolny-golden-ratio"
+      ]
+    },
+    "bibliography/bogomolny-golden-window": {
+      "id": "bibliography/bogomolny-golden-window",
+      "docname": "bibliography/bogomolny-golden-window",
+      "type": "reference",
+      "title": "Cut-the-Knot: Golden Window",
+      "url": "https://geometor.github.io/divine/bibliography/bogomolny-golden-window.html",
+      "kicker": "GEOMETOR • divine",
+      "description": "Cut-the-Knot: Golden Window (1996–2018) Alexander Bogomolny — © 1996–2018. Interactive Mathematics Miscellany and Puzzles (cut-the-knot.org), © 1996–2018 Alexander Bogomolny. URL…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/divine/_static/medallion.svg",
+      "image_alt": "Cut-the-Knot: Golden Window",
+      "facets": {
+        "year": "1996",
+        "year_sort": 1996,
+        "year_display": "1996",
+        "edition_year": "2018"
+      },
+      "bib": {
+        "citation_key": "bogomolny_golden_window"
+      },
+      "labels": [
+        "cite-bogomolny-golden-window"
+      ]
+    },
+    "bibliography/bogomolny-irregular-pentagon": {
+      "id": "bibliography/bogomolny-irregular-pentagon",
+      "docname": "bibliography/bogomolny-irregular-pentagon",
+      "type": "reference",
+      "title": "Cut-the-Knot: Golden Ratio in an Irregular Pentagon",
+      "url": "https://geometor.github.io/divine/bibliography/bogomolny-irregular-pentagon.html",
+      "kicker": "GEOMETOR • divine",
+      "description": "Cut-the-Knot: Golden Ratio in an Irregular Pentagon (1996–2018) Alexander Bogomolny — © 1996–2018. Interactive Mathematics Miscellany and Puzzles (cut-the-knot.org), © 1996–2018 Alexander Bogomolny. URL…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/divine/_static/medallion.svg",
+      "image_alt": "Cut-the-Knot: Golden Ratio in an Irregular Pentagon",
+      "facets": {
+        "year": "1996",
+        "year_sort": 1996,
+        "year_display": "1996",
+        "edition_year": "2018"
+      },
+      "bib": {
+        "citation_key": "bogomolny_irregular_pentagon"
+      },
+      "labels": [
+        "cite-bogomolny-irregular-pentagon"
+      ]
+    },
+    "bibliography/bogomolny-kalogerakis": {
+      "id": "bibliography/bogomolny-kalogerakis",
+      "docname": "bibliography/bogomolny-kalogerakis",
+      "type": "reference",
+      "title": "Cut-the-Knot: Golden Ratio in Two Tangent Circles",
+      "url": "https://geometor.github.io/divine/bibliography/bogomolny-kalogerakis.html",
+      "kicker": "GEOMETOR • divine",
+      "description": "Cut-the-Knot: Golden Ratio in Two Tangent Circles (1996–2018) Alexander Bogomolny — © 1996–2018. Interactive Mathematics Miscellany and Puzzles (cut-the-knot.org), © 1996–2018 Alexander Bogomolny. URL…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/divine/_static/medallion.svg",
+      "image_alt": "Cut-the-Knot: Golden Ratio in Two Tangent Circles",
+      "facets": {
+        "year": "1996",
+        "year_sort": 1996,
+        "year_display": "1996",
+        "edition_year": "2018"
+      },
+      "bib": {
+        "citation_key": "bogomolny_kalogerakis"
+      },
+      "labels": [
+        "cite-bogomolny-kalogerakis"
+      ]
+    },
+    "bibliography/bogomolny-mcgucken-1": {
+      "id": "bibliography/bogomolny-mcgucken-1",
+      "docname": "bibliography/bogomolny-mcgucken-1",
+      "type": "reference",
+      "title": "Cut-the-Knot: Golden Ratio in Two Equal Circles",
+      "url": "https://geometor.github.io/divine/bibliography/bogomolny-mcgucken-1.html",
+      "kicker": "GEOMETOR • divine",
+      "description": "Cut-the-Knot: Golden Ratio in Two Equal Circles (1996–2018) Alexander Bogomolny — © 1996–2018. Interactive Mathematics Miscellany and Puzzles (cut-the-knot.org), © 1996–2018 Alexander Bogomolny. URL…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/divine/_static/medallion.svg",
+      "image_alt": "Cut-the-Knot: Golden Ratio in Two Equal Circles",
+      "facets": {
+        "year": "1996",
+        "year_sort": 1996,
+        "year_display": "1996",
+        "edition_year": "2018"
+      },
+      "bib": {
+        "citation_key": "bogomolny_mcgucken_1"
+      },
+      "labels": [
+        "cite-bogomolny-mcgucken-1"
+      ]
+    },
+    "bibliography/bogomolny-mixtilinear": {
+      "id": "bibliography/bogomolny-mixtilinear",
+      "docname": "bibliography/bogomolny-mixtilinear",
+      "type": "reference",
+      "title": "Cut-the-Knot: Golden Ratio in Mixtilinear Circles",
+      "url": "https://geometor.github.io/divine/bibliography/bogomolny-mixtilinear.html",
+      "kicker": "GEOMETOR • divine",
+      "description": "Cut-the-Knot: Golden Ratio in Mixtilinear Circles (1996–2018) Alexander Bogomolny — © 1996–2018. Interactive Mathematics Miscellany and Puzzles (cut-the-knot.org), © 1996–2018 Alexander Bogomolny. URL…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/divine/_static/medallion.svg",
+      "image_alt": "Cut-the-Knot: Golden Ratio in Mixtilinear Circles",
+      "facets": {
+        "year": "1996",
+        "year_sort": 1996,
+        "year_display": "1996",
+        "edition_year": "2018"
+      },
+      "bib": {
+        "citation_key": "bogomolny_mixtilinear"
+      },
+      "labels": [
+        "cite-bogomolny-mixtilinear"
+      ]
+    },
+    "bibliography/bogomolny-molokach": {
+      "id": "bibliography/bogomolny-molokach",
+      "docname": "bibliography/bogomolny-molokach",
+      "type": "reference",
+      "title": "Cut-the-Knot: Golden Ratio via Golden Rhombus",
+      "url": "https://geometor.github.io/divine/bibliography/bogomolny-molokach.html",
+      "kicker": "GEOMETOR • divine",
+      "description": "Cut-the-Knot: Golden Ratio via Golden Rhombus (1996–2018) Alexander Bogomolny — © 1996–2018. Interactive Mathematics Miscellany and Puzzles (cut-the-knot.org), © 1996–2018 Alexander Bogomolny. URL…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/divine/_static/medallion.svg",
+      "image_alt": "Cut-the-Knot: Golden Ratio via Golden Rhombus",
+      "facets": {
+        "year": "1996",
+        "year_sort": 1996,
+        "year_display": "1996",
+        "edition_year": "2018"
+      },
+      "bib": {
+        "citation_key": "bogomolny_molokach"
+      },
+      "labels": [
+        "cite-bogomolny-molokach"
+      ]
+    },
+    "bibliography/bogomolny-niemeyer": {
+      "id": "bibliography/bogomolny-niemeyer",
+      "docname": "bibliography/bogomolny-niemeyer",
+      "type": "reference",
+      "title": "Cut-the-Knot: Golden Ratio and Midpoints (Jo Niemeyer)",
+      "url": "https://geometor.github.io/divine/bibliography/bogomolny-niemeyer.html",
+      "kicker": "GEOMETOR • divine",
+      "description": "Cut-the-Knot: Golden Ratio and Midpoints (Jo Niemeyer) (1996–2018) Alexander Bogomolny — © 1996–2018. Interactive Mathematics Miscellany and Puzzles (cut-the-knot.org), © 1996–2018 Alexander Bogomolny. URL…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/divine/_static/medallion.svg",
+      "image_alt": "Cut-the-Knot: Golden Ratio and Midpoints (Jo Niemeyer)",
+      "facets": {
+        "year": "1996",
+        "year_sort": 1996,
+        "year_display": "1996",
+        "edition_year": "2018"
+      },
+      "bib": {
+        "citation_key": "bogomolny_niemeyer"
+      },
+      "labels": [
+        "cite-bogomolny-niemeyer"
+      ]
+    },
+    "bibliography/bogomolny-pentagon": {
+      "id": "bibliography/bogomolny-pentagon",
+      "docname": "bibliography/bogomolny-pentagon",
+      "type": "reference",
+      "title": "Cut-the-Knot: Regular Pentagon and Golden Ratio",
+      "url": "https://geometor.github.io/divine/bibliography/bogomolny-pentagon.html",
+      "kicker": "GEOMETOR • divine",
+      "description": "Cut-the-Knot: Regular Pentagon and Golden Ratio (1996–2018) Alexander Bogomolny — © 1996–2018. Interactive Mathematics Miscellany and Puzzles (cut-the-knot.org), © 1996–2018 Alexander Bogomolny. URL…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/divine/_static/medallion.svg",
+      "image_alt": "Cut-the-Knot: Regular Pentagon and Golden Ratio",
+      "facets": {
+        "year": "1996",
+        "year_sort": 1996,
+        "year_display": "1996",
+        "edition_year": "2018"
+      },
+      "bib": {
+        "citation_key": "bogomolny_pentagon"
+      },
+      "labels": [
+        "cite-bogomolny-pentagon"
+      ]
+    },
+    "bibliography/bogomolny-pentagon-dao": {
+      "id": "bibliography/bogomolny-pentagon-dao",
+      "docname": "bibliography/bogomolny-pentagon-dao",
+      "type": "reference",
+      "title": "Cut-the-Knot: Golden Ratio in Regular Pentagon",
+      "url": "https://geometor.github.io/divine/bibliography/bogomolny-pentagon-dao.html",
+      "kicker": "GEOMETOR • divine",
+      "description": "Cut-the-Knot: Golden Ratio in Regular Pentagon (1996–2018) Alexander Bogomolny — © 1996–2018. Interactive Mathematics Miscellany and Puzzles (cut-the-knot.org), © 1996–2018 Alexander Bogomolny. URL…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/divine/_static/medallion.svg",
+      "image_alt": "Cut-the-Knot: Golden Ratio in Regular Pentagon",
+      "facets": {
+        "year": "1996",
+        "year_sort": 1996,
+        "year_display": "1996",
+        "edition_year": "2018"
+      },
+      "bib": {
+        "citation_key": "bogomolny_pentagon_dao"
+      },
+      "labels": [
+        "cite-bogomolny-pentagon-dao"
+      ]
+    },
+    "bibliography/bogomolny-pentagon-tqh": {
+      "id": "bibliography/bogomolny-pentagon-tqh",
+      "docname": "bibliography/bogomolny-pentagon-tqh",
+      "type": "reference",
+      "title": "Cut-the-Knot: Another Golden Ratio in Regular Pentagon",
+      "url": "https://geometor.github.io/divine/bibliography/bogomolny-pentagon-tqh.html",
+      "kicker": "GEOMETOR • divine",
+      "description": "Cut-the-Knot: Another Golden Ratio in Regular Pentagon (1996–2018) Alexander Bogomolny — © 1996–2018. Interactive Mathematics Miscellany and Puzzles (cut-the-knot.org), © 1996–2018 Alexander Bogomolny. URL…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/divine/_static/medallion.svg",
+      "image_alt": "Cut-the-Knot: Another Golden Ratio in Regular Pentagon",
+      "facets": {
+        "year": "1996",
+        "year_sort": 1996,
+        "year_display": "1996",
+        "edition_year": "2018"
+      },
+      "bib": {
+        "citation_key": "bogomolny_pentagon_tqh"
+      },
+      "labels": [
+        "cite-bogomolny-pentagon-tqh"
+      ]
+    },
+    "bibliography/bogomolny-rectangles": {
+      "id": "bibliography/bogomolny-rectangles",
+      "docname": "bibliography/bogomolny-rectangles",
+      "type": "reference",
+      "title": "Cut-the-Knot: Golden Ratio in Square and Circle",
+      "url": "https://geometor.github.io/divine/bibliography/bogomolny-rectangles.html",
+      "kicker": "GEOMETOR • divine",
+      "description": "Cut-the-Knot: Golden Ratio in Square and Circle (1996–2018) Alexander Bogomolny — © 1996–2018. Interactive Mathematics Miscellany and Puzzles (cut-the-knot.org), © 1996–2018 Alexander Bogomolny. URL…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/divine/_static/medallion.svg",
+      "image_alt": "Cut-the-Knot: Golden Ratio in Square and Circle",
+      "facets": {
+        "year": "1996",
+        "year_sort": 1996,
+        "year_display": "1996",
+        "edition_year": "2018"
+      },
+      "bib": {
+        "citation_key": "bogomolny_rectangles"
+      },
+      "labels": [
+        "cite-bogomolny-rectangles"
+      ]
+    },
+    "bibliography/bogomolny-six-pentagons": {
+      "id": "bibliography/bogomolny-six-pentagons",
+      "docname": "bibliography/bogomolny-six-pentagons",
+      "type": "reference",
+      "title": "Cut-the-Knot: Star, Six Pentagons and Golden Ratio",
+      "url": "https://geometor.github.io/divine/bibliography/bogomolny-six-pentagons.html",
+      "kicker": "GEOMETOR • divine",
+      "description": "Cut-the-Knot: Star, Six Pentagons and Golden Ratio (1996–2018) Alexander Bogomolny — © 1996–2018. Interactive Mathematics Miscellany and Puzzles (cut-the-knot.org), © 1996–2018 Alexander Bogomolny. URL…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/divine/_static/medallion.svg",
+      "image_alt": "Cut-the-Knot: Star, Six Pentagons and Golden Ratio",
+      "facets": {
+        "year": "1996",
+        "year_sort": 1996,
+        "year_display": "1996",
+        "edition_year": "2018"
+      },
+      "bib": {
+        "citation_key": "bogomolny_six_pentagons"
+      },
+      "labels": [
+        "cite-bogomolny-six-pentagons"
+      ]
+    },
+    "bibliography/bogomolny-suppa-square": {
+      "id": "bibliography/bogomolny-suppa-square",
+      "docname": "bibliography/bogomolny-suppa-square",
+      "type": "reference",
+      "title": "Cut-the-Knot: Golden Ratio via Two Incircles in a Square",
+      "url": "https://geometor.github.io/divine/bibliography/bogomolny-suppa-square.html",
+      "kicker": "GEOMETOR • divine",
+      "description": "Cut-the-Knot: Golden Ratio via Two Incircles in a Square (1996–2018) Alexander Bogomolny — © 1996–2018. Interactive Mathematics Miscellany and Puzzles (cut-the-knot.org), © 1996–2018 Alexander Bogomolny. URL…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/divine/_static/medallion.svg",
+      "image_alt": "Cut-the-Knot: Golden Ratio via Two Incircles in a Square",
+      "facets": {
+        "year": "1996",
+        "year_sort": 1996,
+        "year_display": "1996",
+        "edition_year": "2018"
+      },
+      "bib": {
+        "citation_key": "bogomolny_suppa_square"
+      },
+      "labels": [
+        "cite-bogomolny-suppa-square"
+      ]
+    },
+    "bibliography/bogomolny-tqh-trapezoid": {
+      "id": "bibliography/bogomolny-tqh-trapezoid",
+      "docname": "bibliography/bogomolny-tqh-trapezoid",
+      "type": "reference",
+      "title": "Cut-the-Knot: Golden Ratio in Isosceles Trapezoid",
+      "url": "https://geometor.github.io/divine/bibliography/bogomolny-tqh-trapezoid.html",
+      "kicker": "GEOMETOR • divine",
+      "description": "Cut-the-Knot: Golden Ratio in Isosceles Trapezoid (1996–2018) Alexander Bogomolny — © 1996–2018. Interactive Mathematics Miscellany and Puzzles (cut-the-knot.org), © 1996–2018 Alexander Bogomolny. URL…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/divine/_static/medallion.svg",
+      "image_alt": "Cut-the-Knot: Golden Ratio in Isosceles Trapezoid",
+      "facets": {
+        "year": "1996",
+        "year_sort": 1996,
+        "year_display": "1996",
+        "edition_year": "2018"
+      },
+      "bib": {
+        "citation_key": "bogomolny_tqh_trapezoid"
+      },
+      "labels": [
+        "cite-bogomolny-tqh-trapezoid"
+      ]
+    },
+    "bibliography/bogomolny-wu-xing": {
+      "id": "bibliography/bogomolny-wu-xing",
+      "docname": "bibliography/bogomolny-wu-xing",
+      "type": "reference",
+      "title": "Cut-the-Knot: Golden Ratio in Wu Xing",
+      "url": "https://geometor.github.io/divine/bibliography/bogomolny-wu-xing.html",
+      "kicker": "GEOMETOR • divine",
+      "description": "Cut-the-Knot: Golden Ratio in Wu Xing (1996–2018) Alexander Bogomolny — © 1996–2018. Interactive Mathematics Miscellany and Puzzles (cut-the-knot.org), © 1996–2018 Alexander Bogomolny. URL…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/divine/_static/medallion.svg",
+      "image_alt": "Cut-the-Knot: Golden Ratio in Wu Xing",
+      "facets": {
+        "year": "1996",
+        "year_sort": 1996,
+        "year_display": "1996",
+        "edition_year": "2018"
+      },
+      "bib": {
+        "citation_key": "bogomolny_wu_xing"
+      },
+      "labels": [
+        "cite-bogomolny-wu-xing"
+      ]
+    },
+    "bibliography/bogomolny-yin-yang": {
+      "id": "bibliography/bogomolny-yin-yang",
+      "docname": "bibliography/bogomolny-yin-yang",
+      "type": "reference",
+      "title": "Cut-the-Knot: Golden Ratio in Yin-Yang",
+      "url": "https://geometor.github.io/divine/bibliography/bogomolny-yin-yang.html",
+      "kicker": "GEOMETOR • divine",
+      "description": "Cut-the-Knot: Golden Ratio in Yin-Yang (1996–2018) Alexander Bogomolny — © 1996–2018. Interactive Mathematics Miscellany and Puzzles (cut-the-knot.org), © 1996–2018 Alexander Bogomolny. URL…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/divine/_static/medallion.svg",
+      "image_alt": "Cut-the-Knot: Golden Ratio in Yin-Yang",
+      "facets": {
+        "year": "1996",
+        "year_sort": 1996,
+        "year_display": "1996",
+        "edition_year": "2018"
+      },
+      "bib": {
+        "citation_key": "bogomolny_yin_yang"
+      },
+      "labels": [
+        "cite-bogomolny-yin-yang"
+      ]
+    },
+    "bibliography/ctk-bataille": {
+      "id": "bibliography/ctk-bataille",
+      "docname": "bibliography/ctk-bataille",
+      "type": "reference",
+      "title": "Cut-the-Knot: From Equilateral Triangle and Square to Golden Ratio",
+      "url": "https://geometor.github.io/divine/bibliography/ctk-bataille.html",
+      "kicker": "GEOMETOR • divine",
+      "description": "Cut-the-Knot: From Equilateral Triangle and Square to Golden Ratio (1996–2018) Alexander Bogomolny — © 1996–2018. Interactive Mathematics Miscellany and Puzzles (cut-the-knot.org), © 1996–2018 Alexander…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/divine/_static/medallion.svg",
+      "image_alt": "Cut-the-Knot: From Equilateral Triangle and Square to Golden Ratio",
+      "facets": {
+        "year": "1996",
+        "year_sort": 1996,
+        "year_display": "1996",
+        "edition_year": "2018"
+      },
+      "bib": {
+        "citation_key": "ctk_bataille"
+      },
+      "labels": [
+        "cite-ctk-bataille"
+      ]
+    },
+    "bibliography/ctk-bui-5step": {
+      "id": "bibliography/ctk-bui-5step",
+      "docname": "bibliography/ctk-bui-5step",
+      "type": "reference",
+      "title": "Cut-the-Knot: Bùi Quang Tuân’s 5-Step Construction of the Golden Ratio",
+      "url": "https://geometor.github.io/divine/bibliography/ctk-bui-5step.html",
+      "kicker": "GEOMETOR • divine",
+      "description": "Cut-the-Knot: Bùi Quang Tuân’s 5-Step Construction of the Golden Ratio (1996–2018) Alexander Bogomolny — © 1996–2018. Interactive Mathematics Miscellany and Puzzles (cut-the-knot.org), © 1996–2018 Alexander…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/divine/_static/medallion.svg",
+      "image_alt": "Cut-the-Knot: Bùi Quang Tuân’s 5-Step Construction of the Golden Ratio",
+      "facets": {
+        "year": "1996",
+        "year_sort": 1996,
+        "year_display": "1996",
+        "edition_year": "2018"
+      },
+      "bib": {
+        "citation_key": "ctk_bui_5step"
+      },
+      "labels": [
+        "cite-ctk-bui-5step"
+      ]
+    },
+    "bibliography/ctk-bui-qtb": {
+      "id": "bibliography/ctk-bui-qtb",
+      "docname": "bibliography/ctk-bui-qtb",
+      "type": "reference",
+      "title": "Cut-the-Knot: Golden Section in Two Equilateral Triangles",
+      "url": "https://geometor.github.io/divine/bibliography/ctk-bui-qtb.html",
+      "kicker": "GEOMETOR • divine",
+      "description": "Cut-the-Knot: Golden Section in Two Equilateral Triangles (1996–2018) Alexander Bogomolny — © 1996–2018. Interactive Mathematics Miscellany and Puzzles (cut-the-knot.org), © 1996–2018 Alexander Bogomolny. URL…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/divine/_static/medallion.svg",
+      "image_alt": "Cut-the-Knot: Golden Section in Two Equilateral Triangles",
+      "facets": {
+        "year": "1996",
+        "year_sort": 1996,
+        "year_display": "1996",
+        "edition_year": "2018"
+      },
+      "bib": {
+        "citation_key": "ctk_bui_qtb"
+      },
+      "labels": [
+        "cite-ctk-bui-qtb"
+      ]
+    },
+    "bibliography/ctk-bui-qtb2": {
+      "id": "bibliography/ctk-bui-qtb2",
+      "docname": "bibliography/ctk-bui-qtb2",
+      "type": "reference",
+      "title": "Cut-the-Knot: Golden Section in Two Equilateral Triangles, II",
+      "url": "https://geometor.github.io/divine/bibliography/ctk-bui-qtb2.html",
+      "kicker": "GEOMETOR • divine",
+      "description": "Cut-the-Knot: Golden Section in Two Equilateral Triangles, II (1996–2018) Alexander Bogomolny — © 1996–2018. Interactive Mathematics Miscellany and Puzzles (cut-the-knot.org), © 1996–2018 Alexander Bogomolny.…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/divine/_static/medallion.svg",
+      "image_alt": "Cut-the-Knot: Golden Section in Two Equilateral Triangles, II",
+      "facets": {
+        "year": "1996",
+        "year_sort": 1996,
+        "year_display": "1996",
+        "edition_year": "2018"
+      },
+      "bib": {
+        "citation_key": "ctk_bui_qtb2"
+      },
+      "labels": [
+        "cite-ctk-bui-qtb2"
+      ]
+    },
+    "bibliography/ctk-buratino2": {
+      "id": "bibliography/ctk-buratino2",
+      "docname": "bibliography/ctk-buratino2",
+      "type": "reference",
+      "title": "Cut-the-Knot: Golden Ratio in Reflected Equilateral Triangles",
+      "url": "https://geometor.github.io/divine/bibliography/ctk-buratino2.html",
+      "kicker": "GEOMETOR • divine",
+      "description": "Cut-the-Knot: Golden Ratio in Reflected Equilateral Triangles (1996–2018) Alexander Bogomolny — © 1996–2018. Interactive Mathematics Miscellany and Puzzles (cut-the-knot.org), © 1996–2018 Alexander Bogomolny.…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/divine/_static/medallion.svg",
+      "image_alt": "Cut-the-Knot: Golden Ratio in Reflected Equilateral Triangles",
+      "facets": {
+        "year": "1996",
+        "year_sort": 1996,
+        "year_display": "1996",
+        "edition_year": "2018"
+      },
+      "bib": {
+        "citation_key": "ctk_buratino2"
+      },
+      "labels": [
+        "cite-ctk-buratino2"
+      ]
+    },
+    "bibliography/ctk-buratino3": {
+      "id": "bibliography/ctk-buratino3",
+      "docname": "bibliography/ctk-buratino3",
+      "type": "reference",
+      "title": "Cut-the-Knot: Golden Ratio in Regular Hexagon and Square",
+      "url": "https://geometor.github.io/divine/bibliography/ctk-buratino3.html",
+      "kicker": "GEOMETOR • divine",
+      "description": "Cut-the-Knot: Golden Ratio in Regular Hexagon and Square (1996–2018) Alexander Bogomolny — © 1996–2018. Interactive Mathematics Miscellany and Puzzles (cut-the-knot.org), © 1996–2018 Alexander Bogomolny. URL…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/divine/_static/medallion.svg",
+      "image_alt": "Cut-the-Knot: Golden Ratio in Regular Hexagon and Square",
+      "facets": {
+        "year": "1996",
+        "year_sort": 1996,
+        "year_display": "1996",
+        "edition_year": "2018"
+      },
+      "bib": {
+        "citation_key": "ctk_buratino3"
+      },
+      "labels": [
+        "cite-ctk-buratino3"
+      ]
+    },
+    "bibliography/ctk-buratino5": {
+      "id": "bibliography/ctk-buratino5",
+      "docname": "bibliography/ctk-buratino5",
+      "type": "reference",
+      "title": "Cut-the-Knot: Golden Ratio in Equilateral Triangle and Incircle",
+      "url": "https://geometor.github.io/divine/bibliography/ctk-buratino5.html",
+      "kicker": "GEOMETOR • divine",
+      "description": "Cut-the-Knot: Golden Ratio in Equilateral Triangle and Incircle (1996–2018) Alexander Bogomolny — © 1996–2018. Interactive Mathematics Miscellany and Puzzles (cut-the-knot.org), © 1996–2018 Alexander Bogomolny.…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/divine/_static/medallion.svg",
+      "image_alt": "Cut-the-Knot: Golden Ratio in Equilateral Triangle and Incircle",
+      "facets": {
+        "year": "1996",
+        "year_sort": 1996,
+        "year_display": "1996",
+        "edition_year": "2018"
+      },
+      "bib": {
+        "citation_key": "ctk_buratino5"
+      },
+      "labels": [
+        "cite-ctk-buratino5"
+      ]
+    },
+    "bibliography/ctk-butterfly-equilateral": {
+      "id": "bibliography/ctk-butterfly-equilateral",
+      "docname": "bibliography/ctk-butterfly-equilateral",
+      "type": "reference",
+      "title": "Cut-the-Knot: Golden Ratio Astride Equilateral Triangle",
+      "url": "https://geometor.github.io/divine/bibliography/ctk-butterfly-equilateral.html",
+      "kicker": "GEOMETOR • divine",
+      "description": "Cut-the-Knot: Golden Ratio Astride Equilateral Triangle (1996–2018) Alexander Bogomolny — © 1996–2018. Interactive Mathematics Miscellany and Puzzles (cut-the-knot.org), © 1996–2018 Alexander Bogomolny. URL…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/divine/_static/medallion.svg",
+      "image_alt": "Cut-the-Knot: Golden Ratio Astride Equilateral Triangle",
+      "facets": {
+        "year": "1996",
+        "year_sort": 1996,
+        "year_display": "1996",
+        "edition_year": "2018"
+      },
+      "bib": {
+        "citation_key": "ctk_butterfly_equilateral"
+      },
+      "labels": [
+        "cite-ctk-butterfly-equilateral"
+      ]
+    },
+    "bibliography/ctk-compass-only": {
+      "id": "bibliography/ctk-compass-only",
+      "docname": "bibliography/ctk-compass-only",
+      "type": "reference",
+      "title": "Cut-the-Knot: Golden Ratio by Compass Only",
+      "url": "https://geometor.github.io/divine/bibliography/ctk-compass-only.html",
+      "kicker": "GEOMETOR • divine",
+      "description": "Cut-the-Knot: Golden Ratio by Compass Only (1996–2018) Alexander Bogomolny — © 1996–2018. Interactive Mathematics Miscellany and Puzzles (cut-the-knot.org), © 1996–2018 Alexander Bogomolny. URL…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/divine/_static/medallion.svg",
+      "image_alt": "Cut-the-Knot: Golden Ratio by Compass Only",
+      "facets": {
+        "year": "1996",
+        "year_sort": 1996,
+        "year_display": "1996",
+        "edition_year": "2018"
+      },
+      "bib": {
+        "citation_key": "ctk_compass_only"
+      },
+      "labels": [
+        "cite-ctk-compass-only"
+      ]
+    },
+    "bibliography/ctk-hofstetter3": {
+      "id": "bibliography/ctk-hofstetter3",
+      "docname": "bibliography/ctk-hofstetter3",
+      "type": "reference",
+      "title": "Cut-the-Knot: Kurt Hofstetter’s 5-Step Construction of the Golden Section",
+      "url": "https://geometor.github.io/divine/bibliography/ctk-hofstetter3.html",
+      "kicker": "GEOMETOR • divine",
+      "description": "Cut-the-Knot: Kurt Hofstetter’s 5-Step Construction of the Golden Section (1996–2018) Alexander Bogomolny — © 1996–2018. Interactive Mathematics Miscellany and Puzzles (cut-the-knot.org), © 1996–2018 Alexander…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/divine/_static/medallion.svg",
+      "image_alt": "Cut-the-Knot: Kurt Hofstetter’s 5-Step Construction of the Golden Section",
+      "facets": {
+        "year": "1996",
+        "year_sort": 1996,
+        "year_display": "1996",
+        "edition_year": "2018"
+      },
+      "bib": {
+        "citation_key": "ctk_hofstetter3"
+      },
+      "labels": [
+        "cite-ctk-hofstetter3"
+      ]
+    },
+    "bibliography/ctk-rusty-compass": {
+      "id": "bibliography/ctk-rusty-compass",
+      "docname": "bibliography/ctk-rusty-compass",
+      "type": "reference",
+      "title": "Cut-the-Knot: Golden Ratio with a Rusty Compass",
+      "url": "https://geometor.github.io/divine/bibliography/ctk-rusty-compass.html",
+      "kicker": "GEOMETOR • divine",
+      "description": "Cut-the-Knot: Golden Ratio with a Rusty Compass (1996–2018) Alexander Bogomolny — © 1996–2018. Interactive Mathematics Miscellany and Puzzles (cut-the-knot.org), © 1996–2018 Alexander Bogomolny. URL…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/divine/_static/medallion.svg",
+      "image_alt": "Cut-the-Knot: Golden Ratio with a Rusty Compass",
+      "facets": {
+        "year": "1996",
+        "year_sort": 1996,
+        "year_display": "1996",
+        "edition_year": "2018"
+      },
+      "bib": {
+        "citation_key": "ctk_rusty_compass"
+      },
+      "labels": [
+        "cite-ctk-rusty-compass"
+      ]
+    },
+    "bibliography/euclid-elements": {
+      "id": "bibliography/euclid-elements",
+      "docname": "bibliography/euclid-elements",
+      "type": "reference",
+      "title": "Elements (Heath Edition)",
+      "url": "https://geometor.github.io/divine/bibliography/euclid-elements.html",
+      "subtitle": "Translated from the Text of Heiberg with Introduction and Commentary — Sir Thomas L. Heath (1926)",
+      "kicker": "GEOMETOR • divine",
+      "description": "Elements (Heath Edition) (c. 300 BCE) Euclid — Book II Prop. 11; Book IV Prop. 10–11; Book VI Def. 3 & Prop. 30; Book XIII Prop. 1–10. Sir Thomas L. Heath, The Thirteen Books of Euclid’s Elements, Cambridge…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/divine/_static/medallion.svg",
+      "image": "https://geometor.github.io/euclid/heath/volume_I/book_i/propositions/47/0363.g1.svg",
+      "image_alt": "Euclid Book I, Proposition 1 — Equilateral Triangle on a Given Finite Straight Line",
+      "facets": {
+        "author": "Euclid of Alexandria",
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE",
+        "edition_year": "1908",
+        "site_url": "https://geometor.github.io/euclid/heath/",
+        "github_url": "https://github.com/geometor/euclid"
+      },
+      "bib": {
+        "publisher": "Cambridge University Press / Dover Publications",
+        "citation_key": "euclid_elements"
+      },
+      "labels": [
+        "cite-euclid-elements"
+      ]
+    },
+    "bibliography/hofstetter-2002": {
+      "id": "bibliography/hofstetter-2002",
+      "docname": "bibliography/hofstetter-2002",
+      "type": "reference",
+      "title": "A Simple Construction of the Golden Section",
+      "url": "https://geometor.github.io/divine/bibliography/hofstetter-2002.html",
+      "kicker": "GEOMETOR • divine",
+      "description": "A Simple Construction of the Golden Section (2002) Kurt Hofstetter — Forum Geometricorum 2, pp. 65–66. Five-circle Mascheroni compass-only construction of the golden section.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/divine/_static/medallion.svg",
+      "image_alt": "A Simple Construction of the Golden Section",
+      "facets": {
+        "year": "2002",
+        "year_sort": 2002,
+        "year_display": "2002"
+      },
+      "bib": {
+        "citation_key": "hofstetter_2002"
+      },
+      "labels": [
+        "cite-hofstetter-2002"
+      ]
+    },
+    "bibliography/hofstetter-2003": {
+      "id": "bibliography/hofstetter-2003",
+      "docname": "bibliography/hofstetter-2003",
+      "type": "reference",
+      "title": "5-Step Division of a Segment in the Golden Section",
+      "url": "https://geometor.github.io/divine/bibliography/hofstetter-2003.html",
+      "kicker": "GEOMETOR • divine",
+      "description": "5-Step Division of a Segment in the Golden Section (2003) Kurt Hofstetter — Forum Geometricorum 3, pp. 205–206. Minimal 5-step straightedge-and-compass internal division of a given segment.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/divine/_static/medallion.svg",
+      "image_alt": "5-Step Division of a Segment in the Golden Section",
+      "facets": {
+        "year": "2003",
+        "year_sort": 2003,
+        "year_display": "2003"
+      },
+      "bib": {
+        "citation_key": "hofstetter_2003"
+      },
+      "labels": [
+        "cite-hofstetter-2003"
+      ]
+    },
+    "bibliography/hofstetter-2004": {
+      "id": "bibliography/hofstetter-2004",
+      "docname": "bibliography/hofstetter-2004",
+      "type": "reference",
+      "title": "Another 5-Step Division of a Segment in the Golden Section",
+      "url": "https://geometor.github.io/divine/bibliography/hofstetter-2004.html",
+      "kicker": "GEOMETOR • divine",
+      "description": "Another 5-Step Division of a Segment in the Golden Section (2004) Kurt Hofstetter — Forum Geometricorum 4, pp. 21–22. Alternative 5-step straightedge-and-compass division using three circles and two lines.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/divine/_static/medallion.svg",
+      "image_alt": "Another 5-Step Division of a Segment in the Golden Section",
+      "facets": {
+        "year": "2004",
+        "year_sort": 2004,
+        "year_display": "2004"
+      },
+      "bib": {
+        "citation_key": "hofstetter_2004"
+      },
+      "labels": [
+        "cite-hofstetter-2004"
+      ]
+    },
+    "bibliography/hofstetter-2005": {
+      "id": "bibliography/hofstetter-2005",
+      "docname": "bibliography/hofstetter-2005",
+      "type": "reference",
+      "title": "Division of a Segment in the Golden Section with Ruler and Rusty Compass",
+      "url": "https://geometor.github.io/divine/bibliography/hofstetter-2005.html",
+      "kicker": "GEOMETOR • divine",
+      "description": "Division of a Segment in the Golden Section with Ruler and Rusty Compass (2005) Kurt Hofstetter — Forum Geometricorum 5, pp. 135–136. Fixed-opening (rusty) compass construction dividing a unit segment in φ.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/divine/_static/medallion.svg",
+      "image_alt": "Division of a Segment in the Golden Section with Ruler and Rusty Compass",
+      "facets": {
+        "year": "2005",
+        "year_sort": 2005,
+        "year_display": "2005"
+      },
+      "bib": {
+        "citation_key": "hofstetter_2005"
+      },
+      "labels": [
+        "cite-hofstetter-2005"
+      ]
+    },
+    "bibliography/hooper-1794": {
+      "id": "bibliography/hooper-1794",
+      "docname": "bibliography/hooper-1794",
+      "type": "reference",
+      "title": "Rational Recreations",
+      "url": "https://geometor.github.io/divine/bibliography/hooper-1794.html",
+      "kicker": "GEOMETOR • divine",
+      "description": "Rational Recreations (1794) William Hooper — 4th ed., Vol. 1, Problem XLIII. Early geometric missing-area rectangle dissection later generalized by Sam Loyd, Martin Gardner, and Paul Curry.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/divine/_static/medallion.svg",
+      "image_alt": "Rational Recreations",
+      "facets": {
+        "year": "1794",
+        "year_sort": 1794,
+        "year_display": "1794"
+      },
+      "bib": {
+        "citation_key": "hooper_1794"
+      },
+      "labels": [
+        "cite-hooper-1794"
+      ]
+    },
+    "bibliography/huntley-1970": {
+      "id": "bibliography/huntley-1970",
+      "docname": "bibliography/huntley-1970",
+      "type": "reference",
+      "title": "The Divine Proportion: A Study in Mathematical Beauty",
+      "url": "https://geometor.github.io/divine/bibliography/huntley-1970.html",
+      "kicker": "GEOMETOR • divine",
+      "description": "The Divine Proportion: A Study in Mathematical Beauty (1970) H. E. Huntley — Dover Publications, New York. Classic exposition including the angle-bisector circle division in the 3-4-5 right triangle.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/divine/_static/medallion.svg",
+      "image_alt": "The Divine Proportion: A Study in Mathematical Beauty",
+      "facets": {
+        "year": "1970",
+        "year_sort": 1970,
+        "year_display": "1970"
+      },
+      "bib": {
+        "citation_key": "huntley_1970"
+      },
+      "labels": [
+        "cite-huntley-1970"
+      ]
+    },
+    "bibliography/index": {
+      "id": "bibliography/index",
+      "docname": "bibliography/index",
+      "type": "article",
+      "title": "Bibliography",
+      "url": "https://geometor.github.io/divine/bibliography/",
+      "kicker": "GEOMETOR • divine",
+      "description": "Searchable record-based bibliography of primary treatises, monographs, and references cited across this archive.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/divine/_static/medallion.svg",
+      "image_alt": "Bibliography",
+      "labels": [
+        "bibliography"
+      ]
+    },
+    "bibliography/kepler-1597": {
+      "id": "bibliography/kepler-1597",
+      "docname": "bibliography/kepler-1597",
+      "type": "reference",
+      "title": "Letter to Michael Mästlin (Tübingen, October 1597)",
+      "url": "https://geometor.github.io/divine/bibliography/kepler-1597.html",
+      "kicker": "GEOMETOR • divine",
+      "description": "Letter to Michael Mästlin (Tübingen, October 1597) (1597) Johannes Kepler — Gesammelte Werke, Vol. 13, Nr. 75. First explicit derivation of the right triangle with sides in geometric progression 1 : √φ : φ.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/divine/_static/medallion.svg",
+      "image_alt": "Letter to Michael Mästlin (Tübingen, October 1597)",
+      "facets": {
+        "year": "1597",
+        "year_sort": 1597,
+        "year_display": "1597"
+      },
+      "bib": {
+        "citation_key": "kepler_1597"
+      },
+      "labels": [
+        "cite-kepler-1597"
+      ]
+    },
+    "bibliography/knott-golden-section": {
+      "id": "bibliography/knott-golden-section",
+      "docname": "bibliography/knott-golden-section",
+      "type": "reference",
+      "title": "Fibonacci Numbers and the Golden Section",
+      "url": "https://geometor.github.io/divine/bibliography/knott-golden-section.html",
+      "kicker": "GEOMETOR • divine",
+      "description": "Fibonacci Numbers and the Golden Section (1996–2024) Ron Knott — University of Surrey Mathematical Archive. Companion archive cataloged in sibling GEOMETOR repository geometor/knott. URL…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/divine/_static/medallion.svg",
+      "image_alt": "Fibonacci Numbers and the Golden Section",
+      "facets": {
+        "year": "1220",
+        "year_sort": 1220,
+        "year_display": "1220",
+        "edition_year": "2024"
+      },
+      "bib": {
+        "citation_key": "knott_golden_section"
+      },
+      "labels": [
+        "cite-knott-golden-section"
+      ]
+    },
+    "bibliography/kocik-2010": {
+      "id": "bibliography/kocik-2010",
+      "docname": "bibliography/kocik-2010",
+      "type": "reference",
+      "title": "Golden Window",
+      "url": "https://geometor.github.io/divine/bibliography/kocik-2010.html",
+      "kicker": "GEOMETOR • divine",
+      "description": "Golden Window (2010) Jerzy Kocik — Mathematics Magazine 83(5), pp. 384–390. Six-circle Apollonian window packing forcing powers of φ, golden rectangles, and Kepler’s triangle.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/divine/_static/medallion.svg",
+      "image_alt": "Golden Window",
+      "facets": {
+        "year": "2010",
+        "year_sort": 2010,
+        "year_display": "2010"
+      },
+      "bib": {
+        "citation_key": "kocik_2010"
+      },
+      "labels": [
+        "cite-kocik-2010"
+      ]
+    },
+    "bibliography/lemoine-1902": {
+      "id": "bibliography/lemoine-1902",
+      "docname": "bibliography/lemoine-1902",
+      "type": "reference",
+      "title": "Géométrographie ou Art des constructions géométriques",
+      "url": "https://geometor.github.io/divine/bibliography/lemoine-1902.html",
+      "kicker": "GEOMETOR • divine",
+      "description": "Géométrographie ou Art des constructions géométriques (1902) Émile Lemoine — Scientia No. 18, C. Naud, Paris. Foundational treatise quantifying operational simplicity of straightedge-and-compass constructions…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/divine/_static/medallion.svg",
+      "image_alt": "Géométrographie ou Art des constructions géométriques",
+      "facets": {
+        "year": "1902",
+        "year_sort": 1902,
+        "year_display": "1902",
+        "edition_year": "1904"
+      },
+      "bib": {
+        "citation_key": "lemoine_1902"
+      },
+      "labels": [
+        "cite-lemoine-1902"
+      ]
+    },
+    "bibliography/odom-coxeter-1983": {
+      "id": "bibliography/odom-coxeter-1983",
+      "docname": "bibliography/odom-coxeter-1983",
+      "type": "reference",
+      "title": "Elementary Problem E3007",
+      "url": "https://geometor.github.io/divine/bibliography/odom-coxeter-1983.html",
+      "kicker": "GEOMETOR • divine",
+      "description": "Elementary Problem E3007 (1983) George Odom & H. S. M. Coxeter — American Mathematical Monthly 90(7), p. 482 (solution 93(7), 1986, p. 566). Equilateral-triangle midline extended to the circumcircle yields the…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/divine/_static/medallion.svg",
+      "image_alt": "Elementary Problem E3007",
+      "facets": {
+        "year": "1983",
+        "year_sort": 1983,
+        "year_display": "1983",
+        "edition_year": "1986"
+      },
+      "bib": {
+        "citation_key": "odom_coxeter_1983"
+      },
+      "labels": [
+        "cite-odom-coxeter-1983"
+      ]
+    },
+    "bibliography/prasolov-2006": {
+      "id": "bibliography/prasolov-2006",
+      "docname": "bibliography/prasolov-2006",
+      "type": "reference",
+      "title": "Problems in Plane Geometry",
+      "url": "https://geometor.github.io/divine/bibliography/prasolov-2006.html",
+      "kicker": "GEOMETOR • divine",
+      "description": "Problems in Plane Geometry (2006) V. V. Prasolov — MCCME, Moscow (5th ed.). Affine equi-area characterization of golden diagonal ratios in irregular convex pentagons.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/divine/_static/medallion.svg",
+      "image_alt": "Problems in Plane Geometry",
+      "facets": {
+        "year": "2006",
+        "year_sort": 2006,
+        "year_display": "2006"
+      },
+      "bib": {
+        "citation_key": "prasolov_2006"
+      },
+      "labels": [
+        "cite-prasolov-2006"
+      ]
+    },
+    "bibliography/ptolemy-almagest": {
+      "id": "bibliography/ptolemy-almagest",
+      "docname": "bibliography/ptolemy-almagest",
+      "type": "reference",
+      "title": "Syntaxis Mathematica (Almagest)",
+      "url": "https://geometor.github.io/divine/bibliography/ptolemy-almagest.html",
+      "kicker": "GEOMETOR • divine",
+      "description": "Syntaxis Mathematica (Almagest) (c. 150 CE) Claudius Ptolemy — Book I, Chapter 10. G. J. Toomer (trans.), Ptolemy’s Almagest, Duckworth / Springer, 1984.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/divine/_static/medallion.svg",
+      "image_alt": "Syntaxis Mathematica (Almagest)",
+      "facets": {
+        "year": "150",
+        "year_sort": 150,
+        "year_label": "ca. 150 CE",
+        "year_display": "ca. 150 CE",
+        "edition_year": "1984"
+      },
+      "bib": {
+        "citation_key": "ptolemy_almagest"
+      },
+      "labels": [
+        "cite-ptolemy-almagest"
+      ]
+    },
     "changelog": {
       "id": "changelog",
       "docname": "changelog",
@@ -1741,78 +3146,6 @@
       "image": "https://geometor.github.io/divine/constructions/07-rhombi-trapezoids-algebra/01-tran-rhombus-incircle/01-tran-rhombus-incircle.svg",
       "image_alt": "Rhombi, Trapezoids, Mixtilinear Circles & Dissections"
     },
-    "constructions/bibliography": {
-      "id": "constructions/bibliography",
-      "docname": "constructions/bibliography",
-      "type": "article",
-      "title": "Bibliography",
-      "url": "https://geometor.github.io/divine/constructions/bibliography.html",
-      "kicker": "GEOMETOR • divine",
-      "description": "Primary mathematical treatises, peer-reviewed journal articles, and curated archival pages from Alexander Bogomolny’s Interactive Mathematics Miscellany and Puzzles (Cut-the-Knot, © 1996–2018).",
-      "description_source": "fallback",
-      "emblem": "https://geometor.github.io/divine/_static/medallion.svg",
-      "image_alt": "Bibliography",
-      "labels": [
-        "cite-euclid-elements",
-        "cite-ptolemy-almagest",
-        "cite-kepler-1597",
-        "cite-hooper-1794",
-        "cite-lemoine-1902",
-        "cite-huntley-1970",
-        "cite-odom-coxeter-1983",
-        "cite-hofstetter-2002",
-        "cite-hofstetter-2003",
-        "cite-hofstetter-2004",
-        "cite-hofstetter-2005",
-        "cite-prasolov-2006",
-        "cite-kocik-2010",
-        "cite-bataille-2011",
-        "cite-knott-golden-section",
-        "cite-bogomolny-golden-ratio",
-        "cite-ctk-compass-only",
-        "cite-ctk-rusty-compass",
-        "cite-ctk-hofstetter3",
-        "cite-ctk-bui-5step",
-        "cite-ctk-bataille",
-        "cite-ctk-bui-qtb",
-        "cite-ctk-bui-qtb2",
-        "cite-ctk-buratino2",
-        "cite-ctk-buratino3",
-        "cite-ctk-buratino5",
-        "cite-ctk-butterfly-equilateral",
-        "cite-bogomolny-rectangles",
-        "cite-bogomolny-buratino1",
-        "cite-bogomolny-2x2",
-        "cite-bogomolny-3x3-1",
-        "cite-bogomolny-3x3-2",
-        "cite-bogomolny-suppa-square",
-        "cite-bogomolny-golden-cross",
-        "cite-bogomolny-arioni-square",
-        "cite-bogomolny-345",
-        "cite-bogomolny-345-tqh",
-        "cite-bogomolny-niemeyer",
-        "cite-bogomolny-bui-3",
-        "cite-bogomolny-pentagon",
-        "cite-bogomolny-pentagon-dao",
-        "cite-bogomolny-pentagon-tqh",
-        "cite-bogomolny-irregular-pentagon",
-        "cite-bogomolny-5-6",
-        "cite-bogomolny-six-pentagons",
-        "cite-bogomolny-wu-xing",
-        "cite-bogomolny-bui-general",
-        "cite-bogomolny-bui-1",
-        "cite-bogomolny-mcgucken-1",
-        "cite-bogomolny-kalogerakis",
-        "cite-bogomolny-four-circles",
-        "cite-bogomolny-3-tangent",
-        "cite-bogomolny-golden-window",
-        "cite-bogomolny-yin-yang",
-        "cite-bogomolny-buratino8",
-        "cite-bogomolny-molokach",
-        "cite-bogomolny-tqh-trapezoid",
-        "cite-bogomolny-mixtilinear"
-      ]
-    },
     "constructions/comparative_table": {
       "id": "constructions/comparative_table",
       "docname": "constructions/comparative_table",
@@ -3084,64 +4417,65 @@
     "about": "about/index",
     "about-index": "about/index",
     "about-divine": "about/index",
-    "cite-euclid-elements": "constructions/bibliography",
-    "cite-ptolemy-almagest": "constructions/bibliography",
-    "cite-kepler-1597": "constructions/bibliography",
-    "cite-hooper-1794": "constructions/bibliography",
-    "cite-lemoine-1902": "constructions/bibliography",
-    "cite-huntley-1970": "constructions/bibliography",
-    "cite-odom-coxeter-1983": "constructions/bibliography",
-    "cite-hofstetter-2002": "constructions/bibliography",
-    "cite-hofstetter-2003": "constructions/bibliography",
-    "cite-hofstetter-2004": "constructions/bibliography",
-    "cite-hofstetter-2005": "constructions/bibliography",
-    "cite-prasolov-2006": "constructions/bibliography",
-    "cite-kocik-2010": "constructions/bibliography",
-    "cite-bataille-2011": "constructions/bibliography",
-    "cite-knott-golden-section": "constructions/bibliography",
-    "cite-bogomolny-golden-ratio": "constructions/bibliography",
-    "cite-ctk-compass-only": "constructions/bibliography",
-    "cite-ctk-rusty-compass": "constructions/bibliography",
-    "cite-ctk-hofstetter3": "constructions/bibliography",
-    "cite-ctk-bui-5step": "constructions/bibliography",
-    "cite-ctk-bataille": "constructions/bibliography",
-    "cite-ctk-bui-qtb": "constructions/bibliography",
-    "cite-ctk-bui-qtb2": "constructions/bibliography",
-    "cite-ctk-buratino2": "constructions/bibliography",
-    "cite-ctk-buratino3": "constructions/bibliography",
-    "cite-ctk-buratino5": "constructions/bibliography",
-    "cite-ctk-butterfly-equilateral": "constructions/bibliography",
-    "cite-bogomolny-rectangles": "constructions/bibliography",
-    "cite-bogomolny-buratino1": "constructions/bibliography",
-    "cite-bogomolny-2x2": "constructions/bibliography",
-    "cite-bogomolny-3x3-1": "constructions/bibliography",
-    "cite-bogomolny-3x3-2": "constructions/bibliography",
-    "cite-bogomolny-suppa-square": "constructions/bibliography",
-    "cite-bogomolny-golden-cross": "constructions/bibliography",
-    "cite-bogomolny-arioni-square": "constructions/bibliography",
-    "cite-bogomolny-345": "constructions/bibliography",
-    "cite-bogomolny-345-tqh": "constructions/bibliography",
-    "cite-bogomolny-niemeyer": "constructions/bibliography",
-    "cite-bogomolny-bui-3": "constructions/bibliography",
-    "cite-bogomolny-pentagon": "constructions/bibliography",
-    "cite-bogomolny-pentagon-dao": "constructions/bibliography",
-    "cite-bogomolny-pentagon-tqh": "constructions/bibliography",
-    "cite-bogomolny-irregular-pentagon": "constructions/bibliography",
-    "cite-bogomolny-5-6": "constructions/bibliography",
-    "cite-bogomolny-six-pentagons": "constructions/bibliography",
-    "cite-bogomolny-wu-xing": "constructions/bibliography",
-    "cite-bogomolny-bui-general": "constructions/bibliography",
-    "cite-bogomolny-bui-1": "constructions/bibliography",
-    "cite-bogomolny-mcgucken-1": "constructions/bibliography",
-    "cite-bogomolny-kalogerakis": "constructions/bibliography",
-    "cite-bogomolny-four-circles": "constructions/bibliography",
-    "cite-bogomolny-3-tangent": "constructions/bibliography",
-    "cite-bogomolny-golden-window": "constructions/bibliography",
-    "cite-bogomolny-yin-yang": "constructions/bibliography",
-    "cite-bogomolny-buratino8": "constructions/bibliography",
-    "cite-bogomolny-molokach": "constructions/bibliography",
-    "cite-bogomolny-tqh-trapezoid": "constructions/bibliography",
-    "cite-bogomolny-mixtilinear": "constructions/bibliography",
+    "cite-bataille-2011": "bibliography/bataille-2011",
+    "cite-bogomolny-2x2": "bibliography/bogomolny-2x2",
+    "cite-bogomolny-3-tangent": "bibliography/bogomolny-3-tangent",
+    "cite-bogomolny-345": "bibliography/bogomolny-345",
+    "cite-bogomolny-345-tqh": "bibliography/bogomolny-345-tqh",
+    "cite-bogomolny-3x3-1": "bibliography/bogomolny-3x3-1",
+    "cite-bogomolny-3x3-2": "bibliography/bogomolny-3x3-2",
+    "cite-bogomolny-5-6": "bibliography/bogomolny-5-6",
+    "cite-bogomolny-arioni-square": "bibliography/bogomolny-arioni-square",
+    "cite-bogomolny-bui-1": "bibliography/bogomolny-bui-1",
+    "cite-bogomolny-bui-3": "bibliography/bogomolny-bui-3",
+    "cite-bogomolny-bui-general": "bibliography/bogomolny-bui-general",
+    "cite-bogomolny-buratino1": "bibliography/bogomolny-buratino1",
+    "cite-bogomolny-buratino8": "bibliography/bogomolny-buratino8",
+    "cite-bogomolny-four-circles": "bibliography/bogomolny-four-circles",
+    "cite-bogomolny-golden-cross": "bibliography/bogomolny-golden-cross",
+    "cite-bogomolny-golden-ratio": "bibliography/bogomolny-golden-ratio",
+    "cite-bogomolny-golden-window": "bibliography/bogomolny-golden-window",
+    "cite-bogomolny-irregular-pentagon": "bibliography/bogomolny-irregular-pentagon",
+    "cite-bogomolny-kalogerakis": "bibliography/bogomolny-kalogerakis",
+    "cite-bogomolny-mcgucken-1": "bibliography/bogomolny-mcgucken-1",
+    "cite-bogomolny-mixtilinear": "bibliography/bogomolny-mixtilinear",
+    "cite-bogomolny-molokach": "bibliography/bogomolny-molokach",
+    "cite-bogomolny-niemeyer": "bibliography/bogomolny-niemeyer",
+    "cite-bogomolny-pentagon": "bibliography/bogomolny-pentagon",
+    "cite-bogomolny-pentagon-dao": "bibliography/bogomolny-pentagon-dao",
+    "cite-bogomolny-pentagon-tqh": "bibliography/bogomolny-pentagon-tqh",
+    "cite-bogomolny-rectangles": "bibliography/bogomolny-rectangles",
+    "cite-bogomolny-six-pentagons": "bibliography/bogomolny-six-pentagons",
+    "cite-bogomolny-suppa-square": "bibliography/bogomolny-suppa-square",
+    "cite-bogomolny-tqh-trapezoid": "bibliography/bogomolny-tqh-trapezoid",
+    "cite-bogomolny-wu-xing": "bibliography/bogomolny-wu-xing",
+    "cite-bogomolny-yin-yang": "bibliography/bogomolny-yin-yang",
+    "cite-ctk-bataille": "bibliography/ctk-bataille",
+    "cite-ctk-bui-5step": "bibliography/ctk-bui-5step",
+    "cite-ctk-bui-qtb": "bibliography/ctk-bui-qtb",
+    "cite-ctk-bui-qtb2": "bibliography/ctk-bui-qtb2",
+    "cite-ctk-buratino2": "bibliography/ctk-buratino2",
+    "cite-ctk-buratino3": "bibliography/ctk-buratino3",
+    "cite-ctk-buratino5": "bibliography/ctk-buratino5",
+    "cite-ctk-butterfly-equilateral": "bibliography/ctk-butterfly-equilateral",
+    "cite-ctk-compass-only": "bibliography/ctk-compass-only",
+    "cite-ctk-hofstetter3": "bibliography/ctk-hofstetter3",
+    "cite-ctk-rusty-compass": "bibliography/ctk-rusty-compass",
+    "cite-euclid-elements": "bibliography/euclid-elements",
+    "cite-hofstetter-2002": "bibliography/hofstetter-2002",
+    "cite-hofstetter-2003": "bibliography/hofstetter-2003",
+    "cite-hofstetter-2004": "bibliography/hofstetter-2004",
+    "cite-hofstetter-2005": "bibliography/hofstetter-2005",
+    "cite-hooper-1794": "bibliography/hooper-1794",
+    "cite-huntley-1970": "bibliography/huntley-1970",
+    "bibliography": "bibliography/index",
+    "cite-kepler-1597": "bibliography/kepler-1597",
+    "cite-knott-golden-section": "bibliography/knott-golden-section",
+    "cite-kocik-2010": "bibliography/kocik-2010",
+    "cite-lemoine-1902": "bibliography/lemoine-1902",
+    "cite-odom-coxeter-1983": "bibliography/odom-coxeter-1983",
+    "cite-prasolov-2006": "bibliography/prasolov-2006",
+    "cite-ptolemy-almagest": "bibliography/ptolemy-almagest",
     "term-golden-ratio": "constructions/glossary",
     "term-golden-section": "constructions/glossary",
     "term-extreme-and-mean-ratio": "constructions/glossary",
