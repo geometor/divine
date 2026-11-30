@@ -9,6 +9,9 @@
 :author: Alexander Bogomolny, Euclid & Contemporary Geometers
 :year: 2024
 :excerpt: A machine-verified symbolic catalog of 45 geometric constructions across seven families certifying 129 exact golden sections.
+:kicker: Mathematical Catalog · 7 Geometric Families · 45 Constructions
+:description: Forty-five certified constructions organized across seven geometric families—from Euclid II.11 and minimal five-step compass divisions to equilateral hexagons, sangaku circle packings.
+:card_image: constructions/05-pentagons-polygons/01-ptolemy-pentagon-pentagram/01-ptolemy-pentagon-pentagram.svg
 
 Catalog of Golden Ratio Constructions
 =====================================

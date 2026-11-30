@@ -17,45 +17,13 @@ Divine Proportion Discovery
 Catalog & Discovery Engine
 --------------------------
 
-.. container:: home-book-hero
+.. card:: constructions/index
+   :layout: hero
+   :highlights: Euclid II.11 <constructions/01-minimal-compass/01-euclid-ii-11/index>, Master Comparative Table <constructions/comparative_table>
 
-   .. container:: home-book-thumb
-
-      .. image:: constructions/05-pentagons-polygons/01-ptolemy-pentagon-pentagram/01-ptolemy-pentagon-pentagram.svg
-         :alt: Claudius Ptolemy's Regular Pentagon and Pentagram Golden Ratio Construction
-         :target: constructions/index.html
-
-   .. container:: home-book-body
-
-      .. rubric:: Mathematical Catalog · 7 Geometric Families · 45 Constructions
-
-      **Catalog of Golden Ratio Constructions** — Forty-five certified constructions organized across seven geometric families—from Euclid II.11 and minimal five-step compass divisions to equilateral hexagons, *sangaku* circle packings, and Ptolemy's pentagon—certifying **129 exact golden sections** and **33 connected golden chains**.
-
-      .. container:: home-actions
-
-         * :doc:`Browse the Catalog → <constructions/index>`
-         * :doc:`Start at Euclid II.11 → <constructions/01-minimal-compass/01-euclid-ii-11/index>`
-         * :doc:`Master Comparative Table → <constructions/comparative_table>`
-
-.. container:: home-book-hero
-
-   .. container:: home-book-thumb
-
-      .. image:: _static/root3-harmonics.png
-         :alt: Root-3 Harmonics and Collinear Golden Chains in GEOMETOR
-         :target: usage/index.html
-
-   .. container:: home-book-body
-
-      .. rubric:: Symbolic Analysis Engine · Python API & Synthesis Guides
-
-      **Automated Golden Section & Chain Scanner** — Build any geometric model with ``geometor.model`` and scan every collinear point sequence for extreme and mean ratio divisions, Rational Trigonometry quadrance ratios (:math:`Q_{\text{long}} / Q_{\text{short}} = \phi^2`), and maximal harmonic golden chains.
-
-      .. container:: home-actions
-
-         * :doc:`Using This Edition & API → <usage/index>`
-         * :doc:`Pattern Analysis Guides → <usage/analysis/index>`
-         * :doc:`Installation & Quick Start → <usage/getting_started>`
+.. card:: usage/index
+   :layout: hero
+   :highlights: Pattern Analysis Guides <usage/analysis/index>, Installation & Quick Start <usage/getting_started>
 
 Key Features
 ------------
