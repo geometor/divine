@@ -4280,7 +4280,6 @@
         "year_sort": 2026,
         "year_display": "2026",
         "era": "17 U.S.C. § 102(b) Catalog",
-        "site_url": "https://geometor.github.io/divine/",
         "languages": [
           "English"
         ]
@@ -4299,7 +4298,8 @@
       "title": "Sources",
       "url": "https://geometor.github.io/divine/sources/",
       "kicker": "GEOMETOR • divine",
-      "description_source": "empty",
+      "description": "This codex organizes Catalog of Golden Ratio Constructions into exact, verifiable geometric constructions and structured scholarly entries.",
+      "description_source": "fallback",
       "emblem": "https://geometor.github.io/divine/_static/medallion.svg",
       "image_alt": "Sources",
       "labels": [
